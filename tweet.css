@@ -1,0 +1,191 @@
+/* Basic reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f8fa;
+    color: #1c1e21;
+    display: flex;
+    justify-content: center;
+  }
+  
+  /* Main container */
+  .container {
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    margin-top: 50px;
+  }
+  
+  /* Sidebar */
+  .sidebar {
+    width: 25%;
+    background-color: #ffffff;
+    padding: 20px;
+    border-right: 1px solid #e1e8ed;
+  }
+  
+  .sidebar h2 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .sidebar ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .sidebar ul li {
+    padding: 15px 0;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+  }
+  
+  .sidebar ul li i {
+    margin-right: 10px;
+  }
+  
+  .sidebar .tweet-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #1da1f2;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+  }
+  
+  /* Tweet box */
+  .tweet-box {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  .tweet-box img {
+    border-radius: 50%;
+    margin-right: 15px;
+  }
+  
+  .tweet-box textarea {
+    width: 100%;
+    height: 80px;
+    padding: 10px;
+    resize: none;
+    border: 1px solid #ccd6dd;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .tweet-box button {
+    padding: 10px 20px;
+    background-color: #1da1f2;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    margin-top: 10px;
+    cursor: pointer;
+  }
+  
+  /* Main Feed */
+  .main-feed {
+    width: 50%;
+    padding: 20px;
+    background-color: white;
+    border-left: 1px solid #e1e8ed;
+    border-right: 1px solid #e1e8ed;
+  }
+  
+  .tweet {
+    display: flex;
+    padding: 15px;
+    border-bottom: 1px solid #e1e8ed;
+    align-items: flex-start;
+  }
+  
+  .tweet img {
+    border-radius: 50%;
+    margin-right: 15px;
+  }
+  
+  .tweet-content {
+    width: 100%;
+  }
+  
+  .tweet-content h4 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  .tweet-content h4 span {
+    color: #657786;
+    font-weight: normal;
+  }
+  
+  .tweet-content p {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  
+  .tweet-actions {
+    display: flex;
+    justify-content: space-between;
+    color: #657786;
+  }
+  
+  .tweet-actions i {
+    cursor: pointer;
+    margin-right: 20px;
+  }
+  
+  /* Right Sidebar */
+  .right-sidebar {
+    width: 25%;
+    padding: 20px;
+    background-color: #ffffff;
+  }
+  
+  .right-sidebar h3 {
+    margin-bottom: 10px;
+  }
+  
+  .right-sidebar ul {
+    list-style: none;
+  }
+  
+  .right-sidebar ul li {
+    padding: 10px 0;
+    border-bottom: 1px solid #e1e8ed;
+    cursor: pointer;
+  }
+  
+  /* Hashtag Filter */
+  .hashtag-filter {
+    margin-top: 20px;
+  }
+  
+  .hashtag-filter input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border-radius: 20px;
+    border: 1px solid #ccd6dd;
+    font-size: 16px;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  

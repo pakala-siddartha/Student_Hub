@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Webpage Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="registrationForm" onsubmit="return validateForm()">
+        <div class="main">
+            <div class="navbar">
+                <div class="icon">
+                    <h2 class="logo">VGNT</h2>
+                </div>
+                <div class="iconn">
+                    <h2 class="logo">
+                        <img src="5.jpg" alt="Logo">
+                    </h2>
+                </div>
+                <div class="menu">
+                    <ul>
+                        <li><a href="#">HOME</a></li>
+                        <li><a href="#">ABOUT</a></li>
+                        <li><a href="#">SERVICE</a></li>
+                        <li><a href="#">DESIGN</a></li>
+                        <li><a href="#">CONTACT</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content">
+                <h1>Student needs & <br><span>Requirements</span></h1>
+                <p class="par">Welcome to Student Needs & Requirements—a platform where students can share ideas,<br> express needs, and collaborate to shape their learning experience. Whether it's academic<br> support, project collaborations , or resource suggestions , your voice matters! Join us in <br>building a student-driven community where ideas flourish and education evolves. <br.</p>
+                <br> </p>
+                <button class="cn"><a href="#">JOIN US</a></button>
+
+                <div class="form">
+                    <h2>Login Here</h2>
+                    <input type="email" id="email" name="email" placeholder="Enter email here">
+                    <input type="password" id="password" name="password" placeholder="Enter Password Here">
+                    <button type="submit" class="btnn">Login</button>
+
+                    <p class="link">Don't have an account?<br>
+                        <a href="#">Sign up </a> here
+                    </p>
+                    <p class="liw">Log in with</p>
+
+                    <div class="icons">
+                        <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-google"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-skype"></ion-icon></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+
+    <script>
+        function validateForm() {
+            var email = document.getElementById("email").value;
+            var password = document.getElementById("password").value;
+            var emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+            if (!email.match(emailPattern)) {
+                alert("Please enter a valid email address.");
+                return false;
+            }
+            if (password.length < 6) {
+                alert("Password must be at least 6 characters long.");
+                return false;
+            }
+            alert("Login successful!");
+             window.location.href = "tweet.html"; // Ensure this matches your actual file name
+    return false;
+            
+        }
+    </script>
+
+</body>
+</html>
